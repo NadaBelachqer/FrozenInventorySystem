@@ -1,0 +1,20 @@
+# Build results
+bin/
+obj/
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
